@@ -25,7 +25,7 @@ gnome-font-viewer                        # manage fonts easily
 gnome-calendar                           # calendar
 gnome-clocks                             # clocks
 localsend                                # send files across devices
-AUR:firefox                              # Mozilla Firefox
+firefox                                  # Mozilla Firefox
 
 # --- AUR Packages (Social) ---
 AUR:linuxqq-appimage                     # Tencent QQ (AppImage)
