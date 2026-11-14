@@ -29,6 +29,7 @@ firefox                                  # Mozilla Firefox
 
 # --- AUR Packages (Social) ---
 AUR:linuxqq-appimage                     # Tencent QQ (AppImage)
+AUR:wechat-appimage                      # WeChat (AppImage)
 AUR:vscodium-bin                         # Open Source Software Binaries of VS Code
 AUR:ungoogled-chromium-bin               # Better Google Chrome
 
