@@ -18,7 +18,7 @@ binds {
     Mod+E hotkey-overlay-title="File Manager" { spawn-sh "env GSK_RENDERER=gl GTK_IM_MODULE=fcitx nautilus"; }
     Mod+T hotkey-overlay-title="Terminal" { spawn "kitty"; }
     Mod+Z hotkey-overlay-title="App Launcher" { spawn "fuzzel"; }
-    Mod+P hotkey-overlay-title="Pick Screen Color" { spawn-sh "hyprpicker | wl-copy"; }
+    Mod+P hotkey-overlay-title="Pick Screen Color" { spawn-sh "niri msg pick-color | wl-copy"; }
 
     // 浏览器
     Mod+B hotkey-overlay-title="Default Browser" { spawn "chromium"; }
