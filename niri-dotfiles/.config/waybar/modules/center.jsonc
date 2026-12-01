@@ -6,7 +6,6 @@
     "on-click": "obs --startrecording --minimize-to-tray",
     "on-click-right": "pkill obs"
   },
-
   // 屏幕共享/录制提示
   "privacy": {
     "icon-spacing": 10,
@@ -20,7 +19,6 @@
       }
     ]
   },
-
   // 截图
   "custom/screenshot": {
     "format": "",
@@ -30,7 +28,6 @@
     "on-click-right": "niri msg action screenshot-window | wl-copy",
     "on-click-middle": "niri msg action screenshot-screen --show-pointer false | wl-copy"
   },
-
   // 熄屏
   "idle_inhibitor": {
     "format": "{icon}",
@@ -41,14 +38,12 @@
     "tooltip-format-activated": "自动熄屏已禁止",
     "tooltip-format-deactivated": "自动熄屏已开启"
   },
-
   // 取色
   "custom/colorpicker": {
     "tooltip-format": "左键：提取颜色",
     "format": "󱏜",
     "on-click": "sleep 0.1; niri msg pick-color | wl-copy"
   },
-
   // 切换性能模式
   "power-profiles-daemon": {
     "format": "{icon}",
@@ -60,7 +55,6 @@
       "power-saver": ""
     }
   },
-
   // 程序启动器
   "custom/applauncher": {
     "tooltip-format": "左键：软件启动菜单\n右键：切换壁纸",
@@ -68,7 +62,6 @@
     "on-click": "fuzzel",
     "on-click-right": "waypaper"
   },
-
   // 时钟
   "clock": {
     "interval": 60,
@@ -78,7 +71,6 @@
     "on-click": "gnome-clocks",
     "on-click-right": "gnome-calendar"
   },
-
   // 蓝牙
   "bluetooth": {
     "format-disabled": "󰂲",
@@ -90,7 +82,6 @@
     "on-click": "~/.config/waybar/scripts/toggle-bluetooth.sh",
     "on-click-right": "kitty --class bluetui -e bluetui"
   },
-
   // 网络
   "network": {
     "format-disconnected": "{icon}",
@@ -98,7 +89,13 @@
     "format-ethernet": "{icon}",
     "format-icons": {
       "disconnected": "󰤮",
-      "wifi": ["󰤯", "󰤟", "󰤢", "󰤥", "󰤨"],
+      "wifi": [
+        "󰤯",
+        "󰤟",
+        "󰤢",
+        "󰤥",
+        "󰤨"
+      ],
       "ethernet": "󰈀"
     },
     // WIFI名称 信号强度 IP地址 设备名

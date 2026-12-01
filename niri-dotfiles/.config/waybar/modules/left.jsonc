@@ -8,7 +8,6 @@
     },
     "ignore-hidden": true
   },
-
   "cffi/niri-taskbar": {
     // module_path
     "module_path": "/usr/lib/waybar/libniri_taskbar.so",
@@ -21,14 +20,12 @@
       ]
     }
   },
-
   "cpu": {
     "interval": 5,
     "format": " {usage}%",
     "min-length": 7,
     "max-length": 7
   },
-
   // 音频可视化
   "custom/cava": {
     "tooltip": false,
@@ -37,7 +34,6 @@
     "exec": "~/.config/waybar/scripts/cava.sh",
     "on-click": "playerctl play-pause"
   },
-
   "memory": {
     "interval": 5,
     "format": " {percentage}%",
@@ -45,19 +41,16 @@
     "max-length": 7,
     "tooltip-format": "内存用量：{used:0.1f}/{total:0.1f} GB"
   },
-
   "niri/window": {
     "format": "{}",
     "rewrite": {}
   },
-
   // 上传/下载模块
   "network#upload": {
-  "interval": 2,
-  "format": " {bandwidthUpBytes}",
-  "tooltip": false
+    "interval": 2,
+    "format": " {bandwidthUpBytes}",
+    "tooltip": false
   },
-
   "network#download": {
     "interval": 2,
     "format": " {bandwidthDownBytes}",
