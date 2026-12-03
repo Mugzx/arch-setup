@@ -4,17 +4,17 @@
 #custom-updates,
 #tray {
     background-color: @surface0;
-    padding: 0 0.39em;
+    padding: 0 0.4em;
     color: @text;
 }
 
 #custom-updates {
     border-radius: 0;
-    padding: 0 0.17em 0 0.39em;
+    padding: 0 0.2em 0 0.4em;
 
 }
 
-#tray { font-size: 1.11em; }
+#tray { font-size: 1.1em; }
 
 /* 亮度控制 */
 #custom-ddcutil-day,
@@ -24,14 +24,14 @@
 #backlight {
     background-color: @base;
     color: @peach;
-    padding: 0 0.33em;
+    padding: 0 0.3em;
 }
 
-#backlight { padding: 0 0.28em 0 0; }
+#backlight { padding: 0 0.3em 0 0; }
 
 #backlight-slider {
     background-color: @base;
-    padding: 0 0.28em 0 0;
+    padding: 0 0.3em 0 0;
 }
 
 #backlight-slider slider {
@@ -44,16 +44,16 @@
 }
 
 #backlight-slider trough {
-    min-height: 0.56em;
-    min-width: 4.44em;
-    border-radius: 0.28em;
+    min-height: 0.6em;
+    min-width: 4.4em;
+    border-radius: 0.3em;
     opacity: 0;
     background-color: @base;
 }
 
 #backlight-slider highlight {
-    min-width: 0.56em;
-    border-radius: 0.28em;
+    min-width: 0.6em;
+    border-radius: 0.3em;
     background-color: @yellow;
 }
 
@@ -65,17 +65,17 @@
 }
 
 #privacy {
-    padding: 0 0.39em;
+    padding: 0 0.4em;
     color: @red;
 }
 
 #pulseaudio {
-    padding: 0 0 0 0.28em;
+    padding: 0 0 0 0.3em;
     color: @peach;
 }
 
 #pulseaudio-slider {
-    padding: 0 0 0 0.56em;
+    padding: 0 0 0 0.6em;
     margin: 0;
 }
 
@@ -88,15 +88,15 @@
 }
 
 #pulseaudio-slider trough {
-    min-height: 0.56em;
-    min-width: 4.44em;
-    border-radius: 0.28em;
+    min-height: 0.6em;
+    min-width: 4.4em;
+    border-radius: 0.3em;
     background-color: @surface0;
 }
 
 #pulseaudio-slider highlight {
     min-width: 0;
-    border-radius: 0.28em;
+    border-radius: 0.3em;
     background-color: @yellow;
 }
 
@@ -104,13 +104,13 @@
 #battery {
     background-color: @mantle;
     color: @mauve;
-    padding: 0 0.39em;
+    padding: 0 0.4em;
 }
 
 #battery.critical:not(.charging) {
     background-color: @mantle;
     color: @red;
-    padding: 0 0.39em;
+    padding: 0 0.4em;
     animation: blink 0.5s steps(12) infinite alternate;
 }
 
@@ -121,10 +121,10 @@
 #custom-logout {
     background-color: @crust;
     color: @maroon;
-    padding: 0 0.56em;
+    padding: 0 0.6em;
 }
 
 #custom-wlogout {
-    padding: 0 0.83em 0 0.56em;
-    font-size: 1.39em;
+    padding: 0 0.8em 0 0.6em;
+    font-size: 1.4em;
 }

@@ -2,7 +2,7 @@
 
 /* 工作区 */
 #workspaces button {
-    padding: 0 0.56em;
+    padding: 0 0.6em;
     background: @crust;
     color: @teal;
 }
@@ -18,7 +18,7 @@
 /* niri任务栏 */
 .niri-taskbar {
     background: @mantle;
-    padding: 0 0 0 0.28em;
+    padding: 0 0 0 0.3em;
 }
 
 .niri-taskbar button:hover {
@@ -49,7 +49,7 @@
 #custom-cava {
     background-color: @base;
     color: @sky;
-    padding: 0 0.39em;
+    padding: 0 0.4em;
 }
 
 #memory {
@@ -59,13 +59,13 @@
 
 /* 窗口 */
 #window {
-    padding: 0 0.56em;
+    padding: 0 0.6em;
     background-color: @surface0;
     color: @text;
 }
 
 #window label {
-    font-size: 0.89em;
+    font-size: 0.9em;
 }
 
 window#waybar.empty #window {
@@ -76,6 +76,6 @@ window#waybar.empty #window {
 #network.download {
     background-color: @surface0;
     color: @text;
-    font-size: 0.89em;
-    padding: 0 0.56em;
+    font-size: 0.9em;
+    padding: 0 0.6em;
 }

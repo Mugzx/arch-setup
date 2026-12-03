@@ -19,11 +19,11 @@ window#waybar {
 
 tooltip {
     background: @surface0;
-    border: 0.17em;
+    border: 0.2em;
     opacity: 1;
 }
 
 tooltip label {
     color: @text;
-    font-size: 0.89em;
+    font-size: 0.9em;
 }
