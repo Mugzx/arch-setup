@@ -8,18 +8,6 @@
     },
     "ignore-hidden": true
   },
-  "cffi/niri-taskbar": {
-    // module_path
-    "module_path": "/usr/lib/waybar/libniri_taskbar.so",
-    "apps": {
-      "signal": [
-        {
-          "match": "\\([0-9]+\\)$",
-          "class": "unread"
-        }
-      ]
-    }
-  },
   "cpu": {
     "interval": 5,
     "format": " {usage}%",

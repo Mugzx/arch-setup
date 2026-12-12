@@ -1,15 +1,4 @@
 {
-  // 软件包更新模块
-  "custom/updates": {
-    "format": "{}{icon}",
-    "return-type": "json",
-    "format-icons": {
-      "has-updates": ""
-    },
-    "exec-if": "which waybar-module-pacman-updates",
-    "exec": "waybar-module-pacman-updates --no-zero-output",
-    "on-click": "kitty -e paru"
-  },
   // 软件托盘
   "tray": {
     "icon-size": 20,

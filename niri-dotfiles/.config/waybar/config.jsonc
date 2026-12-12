@@ -15,7 +15,6 @@
   "modules-left": [
     "niri/workspaces",
     "custom/right_div#8",
-    //"cffi/niri-taskbar",
     "cpu",
     "custom/right_div#7",
     //"custom/cava",
@@ -48,7 +47,6 @@
   ],
   "modules-right": [
     "custom/left_div#5",
-    "custom/updates",
     "tray",
     "custom/left_div#6",
     "group/ddcutil",
