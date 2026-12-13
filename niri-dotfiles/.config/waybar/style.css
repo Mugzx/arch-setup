@@ -8,8 +8,7 @@
     border: none;
     border-radius: 0;
     font-family: "JetBrainsMono Nerd Font Propo", "Sarasa UI SC", "JetBrains Maple Mono";
-    font-size: 15.4px; /* 基准字体大小 */
-    opacity: 1;
+    font-size: 15px;
 }
 
 window#waybar {
@@ -20,7 +19,6 @@ window#waybar {
 tooltip {
     background: @surface0;
     border: 0.2em;
-    opacity: 1;
 }
 
 tooltip label {

@@ -4,7 +4,7 @@
     "icon-size": 20,
     "spacing": 5
   },
-  // 屏幕亮度（外接）
+  // 亮度调节（外接）
   "group/ddcutil": {
     "orientation": "inherit",
     "drawer": {
@@ -26,12 +26,13 @@
     "on-scroll-up": "true",
     "on-scroll-down": "true"
   },
-  // 屏幕亮度
+  // 亮度调节（进度条）
   "backlight/slider": {
     "min": 5,
     "max": 100,
     "orientation": "horizontal"
   },
+  // 亮度调节
   "backlight": {
     "tooltip": false,
     "tooltip-format": "调节亮度",
@@ -62,13 +63,13 @@
     "on-scroll-down": "true"
   },
   "custom/ddcutil-night": {
-    "tooltip-format": "左键：65%外接屏幕亮度",
+    "tooltip-format": "左键：55%外接屏幕亮度",
     "format": "󰃟",
-    "on-click": "ddcutil --display 1 setvcp 10 65",
+    "on-click": "ddcutil --display 1 setvcp 10 55",
     "on-scroll-up": "true",
     "on-scroll-down": "true"
   },
-  // 声音模块
+  // 音频调节
   "group/audio": {
     "orientation": "inherit",
     "drawer": {
@@ -130,7 +131,7 @@
     ],
     "tooltip-format": "剩余电量：{capacity}%\n充 放 电 ：{power}\n可用时间：{timeTo}\n电池健康度：{health}%"
   },
-  // 电源菜单模块
+  // 电源菜单
   "group/powermenu": {
     "orientation": "inherit",
     "drawer": {

@@ -1,7 +1,5 @@
 {
-  /*-------------------
-		left dividers
-	-------------------*/
+  /* 左箭头 */
   "custom/left_div#1": {
     "format": "",
     "tooltip": false
@@ -34,9 +32,7 @@
     "format": "",
     "tooltip": false
   },
-  /*--------------------
-		right dividers
-	--------------------*/
+  /* 右箭头 */
   "custom/right_div#1": {
     "format": "",
     "tooltip": false

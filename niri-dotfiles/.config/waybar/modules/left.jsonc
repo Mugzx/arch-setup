@@ -1,5 +1,5 @@
 {
-  // 工作区 窗口名称
+  // 工作区
   "niri/workspaces": {
     "format": "{icon}",
     "format-icons": {
@@ -8,11 +8,20 @@
     },
     "ignore-hidden": true
   },
+  // CPU
   "cpu": {
     "interval": 5,
     "format": " {usage}%",
     "min-length": 7,
     "max-length": 7
+  },
+  // 内存
+  "memory": {
+    "interval": 5,
+    "format": " {percentage}%",
+    "min-length": 7,
+    "max-length": 7,
+    "tooltip-format": "内存用量：{used:0.1f}/{total:0.1f} GB"
   },
   // 音频可视化
   "custom/cava": {
@@ -22,18 +31,12 @@
     "exec": "~/.config/waybar/scripts/cava.sh",
     "on-click": "playerctl play-pause"
   },
-  "memory": {
-    "interval": 5,
-    "format": " {percentage}%",
-    "min-length": 7,
-    "max-length": 7,
-    "tooltip-format": "内存用量：{used:0.1f}/{total:0.1f} GB"
-  },
+  // 窗口名称
   "niri/window": {
     "format": "{}",
     "rewrite": {}
   },
-  // 上传/下载模块
+  // 上传/下载
   "network#upload": {
     "interval": 2,
     "format": " {bandwidthUpBytes}",

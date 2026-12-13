@@ -1,46 +1,68 @@
-@import "catppuccin-mocha.css";
-
-/* 中间区域图标 */
-#bluetooth,
-#network,
+#custom-recorder,
 #custom-screenshot,
-#custom-recorder {
-    background-color: @base;
+#bluetooth,
+#network {
+    background: @base;
     color: @text;
 }
 
-#bluetooth { padding: 0 0.3em 0 0.5em; font-size: 1.3em; }
-#bluetooth.disabled { padding: 0 0.2em 0 0.5em; }
-#network { padding: 0 0.3em; font-size: 1.2em; }
-#custom-screenshot { padding: 0 0.4em; font-size: 1.3em; }
-#custom-recorder { padding: 0 0.3em; font-size: 1.1em; }
+/* 录屏 */
+#custom-recorder {
+    font-size: 1.1em;
+    padding: 0 0.3em;
+}
 
-#power-profiles-daemon,
+/* 屏幕共享/录制提醒 */
+#privacy {
+    background: @base;
+    color: @red;
+    padding: 0 0.4em;
+}
+
+/* 截图 */
+#custom-screenshot {
+    font-size: 1.3em;
+    padding: 0 0.4em;
+}
+
+/* 自动熄屏、取色、性能模式 */
+#idle_inhibitor,
 #custom-colorpicker,
-#idle_inhibitor {
-    background-color: @red;
+#power-profiles-daemon {
+    background: @red;
     color: @base;
     padding: 0 0.4em;
 }
 
-#idle_inhibitor.activated { padding: 0 0.4em; }
-#power-profiles-daemon { padding: 0 0.4em 0 0.4em; }
-#power-profiles-daemon.performance { color: @yellow; font-size: 1.3em; padding: 0 0.3em 0 0.5em; }
-#power-profiles-daemon.balanced { color: @base; }
-#power-profiles-daemon.power-saver { color: @green; }
+/* 性能模式状态 */
+#power-profiles-daemon.performance,
+#power-profiles-daemon.power-saver { color: @base; }
 
-/* 启动器 */
+/* 程序启动器 */
 #custom-applauncher {
+    background: @yellow;
+    color: @crust;
     font-size: 1.4em;
     padding: 0 0.4em;
-    margin: 0;
-    background-color: @yellow;
-    color: @crust;
 }
 
-/* 时钟和媒体 */
+/* 时钟 */
 #clock {
-    padding: 0 0.5em 0 0.5em;
-    background-color: @blue;
+    background: @blue;
     color: @base;
+    padding: 0 0.5em;
+}
+
+/* 蓝牙 */
+#bluetooth {
+    font-size: 1.3em;
+    padding: 0 0.3em 0 0.5em;
+}
+
+#bluetooth.disabled { padding: 0 0.2em 0 0.5em; }
+
+/* 网络 */
+#network {
+    font-size: 1.2em;
+    padding: 0 0.3em;
 }

@@ -1,123 +1,98 @@
-@import "catppuccin-mocha.css";
-
-/* 托盘 */
+/* 软件托盘 */
 #tray {
-    background-color: @surface0;
-    padding: 0 0.4em;
+    background: @surface0;
     color: @text;
+    padding: 0 0.4em;
 }
 
-#tray { font-size: 1.1em; }
-
-/* 亮度控制 */
-#custom-ddcutil-day,
-#custom-ddcutil-night,
-#custom-ddcutil-sleep,
-#custom-separator,
-#backlight {
-    background-color: @base;
-    color: @peach;
-    padding: 0 0.3em;
-}
-
-#backlight { padding: 0 0.3em 0 0; }
-
-#backlight-slider {
-    background-color: @base;
-    padding: 0 0.3em 0 0;
-}
-
-#backlight-slider slider {
+/* 滑块把手 */
+#backlight-slider slider,
+#pulseaudio-slider slider {
     min-height: 0;
     min-width: 0;
-    opacity: 0;
     background: none;
     border: none;
     box-shadow: none;
 }
 
-#backlight-slider trough {
+#backlight-slider trough,
+#pulseaudio-slider trough {
+    background: @surface0;
+    border-radius: 0.3em;
     min-height: 0.6em;
     min-width: 4.4em;
-    border-radius: 0.3em;
-    opacity: 0;
-    background-color: @base;
 }
 
-#backlight-slider highlight {
+#backlight-slider highlight,
+#pulseaudio-slider highlight {
+    background: @yellow;
+    border-radius: 0.3em;
+    min-height: 0.6em;
     min-width: 0.6em;
-    border-radius: 0.3em;
-    background-color: @yellow;
 }
 
-/* 音频控制 */
-#privacy,
+/* 亮度调节（外接） */
+#custom-ddcutil-day,
+#custom-ddcutil-night,
+#custom-ddcutil-sleep,
+#custom-separator {
+    background: @base;
+    color: @peach;
+    padding: 0 0.3em;
+}
+
+/* 亮度调节 */
+#backlight,
+#backlight-slider {
+    background: @base;
+    color: @peach;
+    padding: 0 0.3em 0 0;
+}
+
+
+/* 音频调节 */
 #pulseaudio,
-#pulseaudio-slider {
-    background-color: @base;
-}
-
-#privacy {
-    padding: 0 0.4em;
-    color: @red;
-}
+#pulseaudio-slider { background: @base; }
 
 #pulseaudio {
-    padding: 0 0 0 0.3em;
     color: @peach;
+    padding: 0 0 0 0.3em;
 }
 
-#pulseaudio-slider {
-    padding: 0 0 0 0.6em;
-    margin: 0;
-}
-
-#pulseaudio-slider slider {
-    min-height: 0;
-    min-width: 0;
-    opacity: 0;
-    background: none;
-    box-shadow: none;
-}
-
-#pulseaudio-slider trough {
-    min-height: 0.6em;
-    min-width: 4.4em;
-    border-radius: 0.3em;
-    background-color: @surface0;
-}
-
-#pulseaudio-slider highlight {
-    min-width: 0;
-    border-radius: 0.3em;
-    background-color: @yellow;
-}
+#pulseaudio-slider { padding: 0 0 0 0.6em; }
 
 /* 电池 */
 #battery {
-    background-color: @mantle;
+    background: @mantle;
     color: @mauve;
     padding: 0 0.4em;
 }
 
 #battery.critical:not(.charging) {
-    background-color: @mantle;
     color: @red;
-    padding: 0 0.4em;
     animation: blink 0.5s steps(12) infinite alternate;
+}
+
+/* 低电量闪烁 */
+@keyframes blink {
+    to {
+        background: @blue;
+        color: @red;
+    }
 }
 
 /* 电源菜单 */
 #custom-wlogout,
 #custom-reboot,
-#custom-lockscreen,
-#custom-logout {
-    background-color: @crust;
+#custom-logout,
+#custom-lockscreen {
+    background: @crust;
     color: @maroon;
     padding: 0 0.6em;
 }
 
+/* 电源按钮 */
 #custom-wlogout {
-    padding: 0 0.8em 0 0.6em;
     font-size: 1.4em;
+    padding: 0 0.8em 0 0.6em;
 }
