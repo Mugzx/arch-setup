@@ -31,8 +31,11 @@
 #power-profiles-daemon {
     background: @red;
     color: @base;
-    padding: 0 0.4em;
+    padding: 0 0.5em;
 }
+
+/* 自动熄屏状态 */
+#idle_inhibitor.deactivated { padding: 0 0.4em 0 0.5em }
 
 /* 性能模式状态 */
 #power-profiles-daemon.performance,
@@ -56,7 +59,7 @@
 /* 蓝牙 */
 #bluetooth {
     font-size: 1.3em;
-    padding: 0 0.3em 0 0.5em;
+    padding: 0 0.3em 0 0.55em;
 }
 
 #bluetooth.disabled { padding: 0 0.2em 0 0.5em; }
